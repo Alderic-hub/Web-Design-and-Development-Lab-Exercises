@@ -1,0 +1,62 @@
+* {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    font-size: 16px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+#main-section {
+    max-width: 90%;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.main-title {
+    color: darkblue;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+p {
+    color: #333;
+}
+
+.description {
+    color: black;
+    line-height: 1.5;
+}
+
+.submit-btn {
+    background-color: black;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+    background-color: #222;
+    outline: 2px solid yellow;
+}
+
+@media (max-width: 600px) {
+    .main-title {
+        font-size: 1.3rem !important;
+    }
+}

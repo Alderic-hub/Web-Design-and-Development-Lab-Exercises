@@ -1,0 +1,21 @@
+* {
+    font-family: Verdana, sans-serif;
+}
+
+.container {
+    margin: 15px;
+    padding: 10px;
+    border: 2px solid black;
+    width: 350px;
+    height: 200px;
+    background-color: lightblue;
+}
+
+#mini-box {
+    margin: 0 auto;
+    padding: 5px;
+    border: 2px dashed green;
+    width: 250px;
+    height: 80px;
+    outline: 2px solid orange;
+}

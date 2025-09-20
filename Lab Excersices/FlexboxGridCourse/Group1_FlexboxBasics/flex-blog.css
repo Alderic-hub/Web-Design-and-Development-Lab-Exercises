@@ -1,0 +1,17 @@
+.blog-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.blog-preview {
+    flex: 1;
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.blog-preview h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
